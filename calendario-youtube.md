@@ -450,3 +450,19 @@ Serie: El tiempo engaña.
 
 #curiosidades #historia #mamut #egipto #sabiasque
 ```
+
+## Lunes 18/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Tus dedos no se arrugan por el agua»
+- **Título:** Tus dedos no se arrugan por el agua #shorts
+- **Descripción:**
+
+```
+Tus dedos no se arrugan por el agua… es tu cerebro 🖐️🧠
+
+¿Cuánto te tardas en la ducha? 👇
+
+Serie: Tu cuerpo te miente.
+
+#curiosidades #cuerpohumano #ciencia #cerebro #sabiasque
+```
