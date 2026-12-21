@@ -434,3 +434,19 @@ Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #cocina #cebolla #ciencia #sabiasque
 ```
+
+## Domingo 17/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Había mamuts cuando ya existían las pirámides»
+- **Título:** Había mamuts cuando ya existían las pirámides #shorts
+- **Descripción:**
+
+```
+Cuando ya existían las pirámides… todavía había mamuts vivos 🦣🔺
+
+¿Lo sabías? 👇
+
+Serie: El tiempo engaña.
+
+#curiosidades #historia #mamut #egipto #sabiasque
+```
