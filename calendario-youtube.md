@@ -530,3 +530,19 @@ Serie: Animales que parecen inventados.
 
 #curiosidades #animales #australia #wombat #sabiasque
 ```
+
+## Sábado 23/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «El mapa de la lengua es falso»
+- **Título:** El mapa de la lengua es falso #shorts
+- **Descripción:**
+
+```
+El mapa de la lengua de la escuela es falso 👅🗺️
+
+Haz la prueba con azúcar 👇
+
+Serie: Mitos que todos creen.
+
+#curiosidades #mitos #cuerpohumano #ciencia #sabiasque
+```
