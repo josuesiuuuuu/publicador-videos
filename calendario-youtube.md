@@ -306,3 +306,19 @@ Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #psicologia #fotos #cerebro #sabiasque
 ```
+
+## Sábado 09/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Cleopatra y la Luna»
+- **Título:** Cleopatra y la Luna #shorts
+- **Descripción:**
+
+```
+Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides 🏛️🚀
+
+¿Ya lo sabías? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #historia #egipto #cleopatra #sabiasque
+```
