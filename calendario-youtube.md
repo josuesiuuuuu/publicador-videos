@@ -354,3 +354,19 @@ Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #tiburones #animales #historia #sabiasque
 ```
+
+## Martes 12/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Vas a bostezar»
+- **Título:** Vas a bostezar #shorts
+- **Descripción:**
+
+```
+¿Bostezaste viendo esto? 🥱
+
+Dime en los comentarios en qué segundo te ganó 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #cerebro #bostezo #ciencia #sabiasque
+```
