@@ -562,3 +562,19 @@ Serie: Tu cuerpo te miente.
 
 #curiosidades #cuerpohumano #ciencia #pruebalo #sabiasque
 ```
+
+## Lunes 25/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Los flamencos nacen grises»
+- **Título:** Los flamencos nacen grises #shorts
+- **Descripción:**
+
+```
+Los flamencos nacen grises 🦩
+
+Eres lo que comes… literal 👇
+
+Serie: Animales que parecen inventados.
+
+#curiosidades #animales #flamenco #naturaleza #sabiasque
+```
