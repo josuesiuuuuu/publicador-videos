@@ -466,3 +466,19 @@ Serie: Tu cuerpo te miente.
 
 #curiosidades #cuerpohumano #ciencia #cerebro #sabiasque
 ```
+
+## Martes 19/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Al toro no le molesta el rojo»
+- **Título:** Al toro no le molesta el rojo #shorts
+- **Descripción:**
+
+```
+Al toro no le molesta el rojo… casi ni lo ve 🐂🟥
+
+¿Tú también lo creías? 👇
+
+Serie: Mitos que todos creen.
+
+#curiosidades #mitos #animales #ciencia #sabiasque
+```
