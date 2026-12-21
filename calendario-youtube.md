@@ -370,3 +370,19 @@ Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #cerebro #bostezo #ciencia #sabiasque
 ```
+
+## Miércoles 13/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «El arroz no salva tu celular»
+- **Título:** El arroz no salva tu celular #shorts
+- **Descripción:**
+
+```
+El arroz no salva tu celular mojado 📱🍚
+
+¿Alguna vez lo intentaste? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #celular #mitos #tecnologia #sabiasque
+```
