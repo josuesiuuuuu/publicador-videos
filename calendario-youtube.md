@@ -290,3 +290,19 @@ Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #cerebro #cosquillas #ciencia #sabiasque
 ```
+
+## Viernes 08/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Por qué odias tus fotos»
+- **Título:** Por qué odias tus fotos #shorts
+- **Descripción:**
+
+```
+No te ves mal en las fotos… te ves al derecho 📸🪞
+
+¿Tú también borras tus fotos? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #psicologia #fotos #cerebro #sabiasque
+```
