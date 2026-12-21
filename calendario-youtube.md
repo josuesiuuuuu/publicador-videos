@@ -514,3 +514,19 @@ Serie: Tu cuerpo te miente.
 
 #curiosidades #cuerpohumano #columna #ciencia #sabiasque
 ```
+
+## Viernes 22/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «El animal que hace caca en cubos»
+- **Título:** El animal que hace caca en cubos #shorts
+- **Descripción:**
+
+```
+Existe un animal que hace caca en cubos 🟫💩
+
+Etiqueta al que se tarda en el baño 👇
+
+Serie: Animales que parecen inventados.
+
+#curiosidades #animales #australia #wombat #sabiasque
+```
