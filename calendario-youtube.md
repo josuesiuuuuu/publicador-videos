@@ -5,6 +5,54 @@ Mientras Google aprueba la auditoría de la API, programa estos Shorts a mano en
 
 ## Lunes 21/12/2026 · 6:17 p. m.
 
+- **Archivo:** `Videos finales` → «Nunca has tocado nada»
+- **Título:** Nunca has tocado nada #shorts
+- **Descripción:**
+
+```
+Nunca has tocado nada… al menos no como crees 🤚⚛️
+
+¿Ya lo sabías o te acaba de cambiar el día? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #ciencia #fisica #atomos #sabiasque
+```
+
+## Martes 22/12/2026 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Tu cabeza es más vieja que tus pies»
+- **Título:** Tu cabeza es más vieja que tus pies #shorts
+- **Descripción:**
+
+```
+Tu cabeza es más vieja que tus pies… y está medido ⏱️🧠
+
+¿Tú vives en piso alto o bajo? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #ciencia #fisica #relatividad #sabiasque
+```
+
+## Miércoles 23/12/2026 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Barajar una baraja»
+- **Título:** Barajar una baraja #shorts
+- **Descripción:**
+
+```
+Cada vez que barajas bien… creas algo que nunca había existido 🃏🌌
+
+¿Cuántas veces barajas tú? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #matematicas #cartas #probabilidad #sabiasque
+```
+
+## Jueves 24/12/2026 · 6:17 p. m.
+
 - **Archivo:** `Videos finales` → «Una hoja doblada 42 veces llega a la Luna»
 - **Título:** Una hoja doblada 42 veces llega a la Luna #shorts
 - **Descripción:**
@@ -19,7 +67,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #matematicas #exponencial #luna #sabiasque
 ```
 
-## Martes 22/12/2026 · 6:17 p. m.
+## Viernes 25/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Cada palomita es una olla de presión»
 - **Título:** Cada palomita es una olla de presión #shorts
@@ -35,7 +83,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #ciencia #palomitas #fisica #sabiasque
 ```
 
-## Miércoles 23/12/2026 · 6:17 p. m.
+## Sábado 26/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Si el Sol desapareciera»
 - **Título:** Si el Sol desapareciera #shorts
@@ -51,7 +99,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #espacio #sol #fisica #sabiasque
 ```
 
-## Jueves 24/12/2026 · 6:17 p. m.
+## Domingo 27/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Lo que suena cuando te truenas los dedos»
 - **Título:** Lo que suena cuando te truenas los dedos #shorts
@@ -67,7 +115,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #ciencia #cuerpohumano #sabiasque #dedos
 ```
 
-## Viernes 25/12/2026 · 6:17 p. m.
+## Lunes 28/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «La paradoja del cumpleaños»
 - **Título:** La paradoja del cumpleaños #shorts
@@ -83,7 +131,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #matematicas #probabilidad #cumpleaños #sabiasque
 ```
 
-## Sábado 26/12/2026 · 6:17 p. m.
+## Martes 29/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Estás respirando el último aliento de Julio César»
 - **Título:** Estás respirando el último aliento de Julio César #shorts
@@ -99,7 +147,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #historia #ciencia #juliocesar #sabiasque
 ```
 
-## Domingo 27/12/2026 · 6:17 p. m.
+## Miércoles 30/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Tu cerebro vive a oscuras»
 - **Título:** Tu cerebro vive a oscuras #shorts
@@ -115,7 +163,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #cerebro #ciencia #vision #sabiasque
 ```
 
-## Lunes 28/12/2026 · 6:17 p. m.
+## Jueves 31/12/2026 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «El olor a lluvia no es de la lluvia»
 - **Título:** El olor a lluvia no es de la lluvia #shorts
@@ -131,7 +179,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #ciencia #lluvia #naturaleza #sabiasque
 ```
 
-## Martes 29/12/2026 · 6:17 p. m.
+## Viernes 01/01/2027 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Respiras por turnos»
 - **Título:** Respiras por turnos #shorts
@@ -147,7 +195,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #cuerpohumano #ciencia #nariz #sabiasque
 ```
 
-## Miércoles 30/12/2026 · 6:17 p. m.
+## Sábado 02/01/2027 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «La bolsa de papas no trae aire»
 - **Título:** La bolsa de papas no trae aire #shorts
@@ -163,7 +211,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #ciencia #papas #quimica #sabiasque
 ```
 
-## Jueves 31/12/2026 · 6:17 p. m.
+## Domingo 03/01/2027 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «La piel de gallina»
 - **Título:** La piel de gallina #shorts
@@ -179,7 +227,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #cuerpohumano #ciencia #evolucion #sabiasque
 ```
 
-## Viernes 01/01/2027 · 6:17 p. m.
+## Lunes 04/01/2027 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Estás hecho de estrellas que explotaron»
 - **Título:** Estás hecho de estrellas que explotaron #shorts
@@ -195,7 +243,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #espacio #estrellas #ciencia #sabiasque
 ```
 
-## Sábado 02/01/2027 · 6:17 p. m.
+## Martes 05/01/2027 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Eres casi puro vacío»
 - **Título:** Eres casi puro vacío #shorts
@@ -211,7 +259,7 @@ Sígueme para más cosas que nunca te explicaron.
 #curiosidades #atomos #fisica #ciencia #sabiasque
 ```
 
-## Domingo 03/01/2027 · 6:17 p. m.
+## Miércoles 06/01/2027 · 6:17 p. m.
 
 - **Archivo:** `Videos finales` → «Todo lo que ves es el pasado»
 - **Título:** Todo lo que ves es el pasado #shorts
@@ -225,4 +273,20 @@ Nunca has visto el presente 👁️⏳
 Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #luz #cerebro #ciencia #sabiasque
+```
+
+## Jueves 07/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «Por qué no puedes hacerte cosquillas»
+- **Título:** Por qué no puedes hacerte cosquillas #shorts
+- **Descripción:**
+
+```
+No te puedes hacer cosquillas… y la culpa es de tu cerebro 🤭🧠
+
+¿Tú tienes muchas cosquillas? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #cerebro #cosquillas #ciencia #sabiasque
 ```
