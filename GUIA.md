@@ -27,7 +27,7 @@ Ahora hay **14 videos activos** (del 09 «Una hoja doblada 42 veces» al 22 «To
    - Si te pide aceptar una invitación de evaluador: en Instagram, Configuración → Apps y sitios web → **Invitaciones de evaluador** → Aceptar, y vuelve a generar el token.
 4. **Guárdalo en GitHub (nunca lo pegues en el chat).** Copia el token y en la Terminal escribe (cambia `TU_USUARIO`):
    ```
-   gh secret set IG_TOKEN --repo TU_USUARIO/publicador-videos
+   gh secret set IG_TOKEN --repo josuesiuuuuu/publicador-videos
    ```
    Pega el token cuando lo pida (no se ve al pegarlo) y da Enter.
 
@@ -38,7 +38,7 @@ El token de Instagram dura 60 días; el publicador lo renueva cada lunes, y para
 1. Entra a https://github.com/settings/personal-access-tokens/new
 2. Nombre: "renovar token". Expiración: **1 año**. Repository access: **Only select repositories** → `publicador-videos`.
 3. Permissions → Repository permissions → **Secrets: Read and write** → Generate token.
-4. En la Terminal: `gh secret set GH_PAT --repo TU_USUARIO/publicador-videos` y pega la llave.
+4. En la Terminal: `gh secret set GH_PAT --repo josuesiuuuuu/publicador-videos` y pega la llave.
 
 ## Paso 4 · Prueba
 
