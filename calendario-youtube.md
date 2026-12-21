@@ -322,3 +322,19 @@ Sígueme para más cosas que nunca te explicaron.
 
 #curiosidades #historia #egipto #cleopatra #sabiasque
 ```
+
+## Domingo 10/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «El olor de tu casa»
+- **Título:** El olor de tu casa #shorts
+- **Descripción:**
+
+```
+Tu casa tiene un olor… y tú eres el único que no lo huele 🏠👃
+
+¿A qué huele la casa de tu mejor amigo? 👇
+
+Sígueme para más cosas que nunca te explicaron.
+
+#curiosidades #cerebro #olfato #ciencia #sabiasque
+```
