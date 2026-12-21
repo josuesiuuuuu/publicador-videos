@@ -546,3 +546,19 @@ Serie: Mitos que todos creen.
 
 #curiosidades #mitos #cuerpohumano #ciencia #sabiasque
 ```
+
+## Domingo 24/01/2027 · 6:17 p. m.
+
+- **Archivo:** `Videos finales` → «No puedes tragar y respirar a la vez»
+- **Título:** No puedes tragar y respirar a la vez #shorts
+- **Descripción:**
+
+```
+Intenta tragar y respirar al mismo tiempo 😮‍💨
+
+¿Lo lograste? 👇
+
+Serie: Tu cuerpo te miente.
+
+#curiosidades #cuerpohumano #ciencia #pruebalo #sabiasque
+```
