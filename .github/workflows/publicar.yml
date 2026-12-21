@@ -1,0 +1,108 @@
+name: Publicar el video del día
+
+on:
+  schedule:
+    # 00:17 UTC = 6:17 p. m. en El Salvador (UTC-6). Cambia la hora aquí.
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Solo probar (procesa el video pero NO publica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+env:
+  PRUEBA: ${{ github.event_name == 'workflow_dispatch' && inputs.prueba && '--prueba' || '' }}
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      slug: ${{ steps.cola.outputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: cola
+        env:
+          YOUTUBE_ACTIVO: ${{ vars.YOUTUBE_ACTIVO }}
+        run: echo "slug=$(python3 publicar.py siguiente)" >> "$GITHUB_OUTPUT"
+      - if: steps.cola.outputs.slug != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p sitio
+          gh release download videos -p "${{ steps.cola.outputs.slug }}.mp4" -D sitio
+          touch sitio/.nojekyll
+      - if: steps.cola.outputs.slug != ''
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: sitio
+
+  enlace:
+    needs: preparar
+    if: needs.preparar.outputs.slug != ''
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    outputs:
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4
+
+  publicar:
+    needs: [preparar, enlace]
+    runs-on: ubuntu-latest
+    env:
+      SLUG: ${{ needs.preparar.outputs.slug }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      YOUTUBE_ACTIVO: ${{ vars.YOUTUBE_ACTIVO }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar a que el enlace del video responda
+        run: |
+          URL="${{ needs.enlace.outputs.url }}$SLUG.mp4"
+          for i in $(seq 1 30); do
+            if curl -sfI "$URL" >/dev/null; then echo "listo: $URL"; exit 0; fi
+            sleep 10
+          done
+          echo "El enlace no respondió"; exit 1
+      - name: Instagram
+        run: python3 publicar.py instagram "$SLUG" "${{ needs.enlace.outputs.url }}$SLUG.mp4" $PRUEBA
+      - name: YouTube
+        if: vars.YOUTUBE_ACTIVO == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          gh release download videos -p "$SLUG.mp4" -D .
+          python3 publicar.py youtube "$SLUG" "$SLUG.mp4" $PRUEBA
+      - name: Guardar lo publicado en la cola
+        if: always() && env.PRUEBA == ''
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add cola.json
+          git diff --cached --quiet || (git commit -m "Publicado: $SLUG" && git push)
+      - name: Renovar el token de Instagram (los lunes)
+        if: always() && env.PRUEBA == ''
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          [ "$(date -u +%u)" = "1" ] || exit 0
+          NUEVO=$(python3 publicar.py renovar-token) || { echo "No se pudo renovar (se intenta el próximo lunes)"; exit 0; }
+          echo "::add-mask::$NUEVO"
+          printf '%s' "$NUEVO" | gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY"
+          echo "Token de Instagram renovado por 60 días."
