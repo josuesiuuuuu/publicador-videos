@@ -15,7 +15,7 @@ FABRICA = AQUI.parent / "fabrica"
 COLA = AQUI / "cola.json"
 CAL = AQUI / "calendario-youtube.md"
 # Los primeros videos (estilo viejo o con pantallas de texto) empiezan en pausa.
-PAUSADOS = {"ventanas-avion", "punto-ciego", "voz-grabada", "hotel-infinito", "infinitos-grandes", "nunca-tocado", "cabeza-pies", "baraja"}
+PAUSADOS = {"ventanas-avion", "punto-ciego", "voz-grabada", "hotel-infinito", "infinitos-grandes"}
 HORA = (18, 17)  # hora local de publicación (la misma del cron)
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 
